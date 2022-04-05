@@ -2,7 +2,7 @@
 <br/><br/>
 注册腾讯云
 <br/>
-在https://console.cloud.tencent.com/cam/capi里面找到访问密钥->API密钥管理->新建密钥。拿到SecretId和SecretKey
+在https://console.cloud.tencent.com/cam/capi 里面找到访问密钥->API密钥管理->新建密钥。拿到SecretId和SecretKey
 <br/>
 在https://console.cloud.tencent.com/aiface 找到人员库管理,新建人员库。名称随意。人员库ID尽量不要带中文,算法模型选择3.0。记住人员库ID
 
